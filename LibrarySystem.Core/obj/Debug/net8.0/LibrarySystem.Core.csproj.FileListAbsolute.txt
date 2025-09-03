@@ -1,0 +1,12 @@
+/workspace/LibrarySystem.Core/bin/Debug/net8.0/LibrarySystem.Core.deps.json
+/workspace/LibrarySystem.Core/bin/Debug/net8.0/LibrarySystem.Core.dll
+/workspace/LibrarySystem.Core/bin/Debug/net8.0/LibrarySystem.Core.pdb
+/workspace/LibrarySystem.Core/obj/Debug/net8.0/LibrarySystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/LibrarySystem.Core/obj/Debug/net8.0/LibrarySystem.Core.AssemblyInfoInputs.cache
+/workspace/LibrarySystem.Core/obj/Debug/net8.0/LibrarySystem.Core.AssemblyInfo.cs
+/workspace/LibrarySystem.Core/obj/Debug/net8.0/LibrarySystem.Core.csproj.CoreCompileInputs.cache
+/workspace/LibrarySystem.Core/obj/Debug/net8.0/LibrarySystem.Core.sourcelink.json
+/workspace/LibrarySystem.Core/obj/Debug/net8.0/LibrarySystem.Core.dll
+/workspace/LibrarySystem.Core/obj/Debug/net8.0/refint/LibrarySystem.Core.dll
+/workspace/LibrarySystem.Core/obj/Debug/net8.0/LibrarySystem.Core.pdb
+/workspace/LibrarySystem.Core/obj/Debug/net8.0/ref/LibrarySystem.Core.dll
